@@ -1,0 +1,365 @@
+/* =========================================================
+   SMIU Events Portal - Shared Stylesheet
+   ========================================================= */
+
+:root {
+  --smiu-primary: #0d3b66;
+  --smiu-primary-dark: #092a4d;
+  --smiu-secondary: #ee6c4d;
+  --smiu-gold: #ffb703;
+  --smiu-light: #f7f9fb;
+  --smiu-dark: #16213e;
+  --smiu-text-muted: #6c757d;
+  --smiu-radius: 0.75rem;
+  --smiu-shadow: 0 10px 25px rgba(13, 59, 102, 0.12);
+  --smiu-shadow-hover: 0 16px 32px rgba(13, 59, 102, 0.2);
+  --smiu-transition: all 0.3s ease;
+  --font-heading: "Poppins", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+/* ---------- Base typography ---------- */
+body {
+  font-family: var(--font-body);
+  color: var(--smiu-dark);
+  background-color: var(--smiu-light);
+}
+
+h1, h2, h3, h4, h5, h6,
+.navbar-brand,
+.fw-heading {
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+.section-title {
+  font-weight: 700;
+  color: var(--smiu-primary);
+  margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+  color: var(--smiu-text-muted);
+  margin-bottom: 2.5rem;
+}
+
+.section-padding {
+  padding: 4.5rem 0;
+}
+
+/* ---------- Navbar ---------- */
+.navbar-smiu {
+  background-color: var(--smiu-primary);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-smiu .navbar-brand {
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.navbar-smiu .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+  margin: 0 0.25rem;
+  position: relative;
+  transition: var(--smiu-transition);
+}
+
+.navbar-smiu .nav-link:hover {
+  color: var(--smiu-gold);
+}
+
+.navbar-smiu .nav-link.active {
+  color: var(--smiu-gold);
+  font-weight: 700;
+}
+
+.navbar-smiu .nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 0.75rem;
+  right: 0.75rem;
+  bottom: -2px;
+  height: 2px;
+  background-color: var(--smiu-gold);
+  border-radius: 2px;
+}
+
+/* ---------- Hero section ---------- */
+.hero-section {
+  position: relative;
+  min-height: 82vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, rgba(13, 59, 102, 0.92), rgba(22, 33, 62, 0.88)),
+    url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=80")
+      center/cover no-repeat;
+  color: #fff;
+}
+
+.hero-section h1 {
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  font-weight: 700;
+}
+
+.hero-section p.lead {
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 620px;
+}
+
+.btn-smiu-primary {
+  background-color: var(--smiu-secondary);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.65rem 1.75rem;
+  border-radius: 50px;
+  transition: var(--smiu-transition);
+}
+
+.btn-smiu-primary:hover {
+  background-color: #d85a3d;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: var(--smiu-shadow-hover);
+}
+
+.btn-smiu-outline {
+  border: 2px solid #fff;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.6rem 1.7rem;
+  border-radius: 50px;
+  transition: var(--smiu-transition);
+  background: transparent;
+}
+
+.btn-smiu-outline:hover {
+  background-color: #fff;
+  color: var(--smiu-primary);
+}
+
+/* ---------- Cards (events / societies) ---------- */
+.event-card,
+.society-card {
+  border: none;
+  border-radius: var(--smiu-radius);
+  box-shadow: var(--smiu-shadow);
+  overflow: hidden;
+  transition: var(--smiu-transition);
+  height: 100%;
+  background: #fff;
+}
+
+.event-card:hover,
+.society-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--smiu-shadow-hover);
+}
+
+.event-card img,
+.society-card img {
+  height: 190px;
+  object-fit: cover;
+}
+
+.event-card .card-title,
+.society-card .card-title {
+  font-family: var(--font-heading);
+  color: var(--smiu-primary);
+}
+
+.event-meta {
+  font-size: 0.85rem;
+  color: var(--smiu-text-muted);
+}
+
+/* Category badge colors */
+.badge-technology { background-color: #0d6efd; }
+.badge-cultural { background-color: #d63384; }
+.badge-sports { background-color: #198754; }
+.badge-business { background-color: #fd7e14; }
+.badge-social { background-color: #6f42c1; }
+.badge-academic { background-color: #20c997; }
+
+/* ---------- Why join / feature icons ---------- */
+.feature-icon {
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: rgba(13, 59, 102, 0.1);
+  color: var(--smiu-primary);
+  font-size: 1.8rem;
+  margin: 0 auto 1rem;
+  transition: var(--smiu-transition);
+}
+
+.feature-box:hover .feature-icon {
+  background-color: var(--smiu-primary);
+  color: #fff;
+  transform: scale(1.08);
+}
+
+/* ---------- Stats section ---------- */
+.stats-section {
+  background: linear-gradient(135deg, var(--smiu-primary), var(--smiu-primary-dark));
+  color: #fff;
+}
+
+.stat-number {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 2.75rem;
+  color: var(--smiu-gold);
+}
+
+.stat-label {
+  color: rgba(255, 255, 255, 0.85);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.85rem;
+}
+
+/* ---------- Footer ---------- */
+.footer-smiu {
+  background-color: var(--smiu-dark);
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.footer-smiu h5 {
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.footer-smiu a {
+  color: rgba(255, 255, 255, 0.65);
+  text-decoration: none;
+  transition: var(--smiu-transition);
+}
+
+.footer-smiu a:hover {
+  color: var(--smiu-gold);
+  padding-left: 3px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.85rem;
+}
+
+/* ---------- Events page (search / filter / table) ---------- */
+.filter-bar {
+  background: #fff;
+  border-radius: var(--smiu-radius);
+  box-shadow: var(--smiu-shadow);
+  padding: 1.25rem;
+}
+
+.no-results {
+  display: none;
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--smiu-text-muted);
+}
+
+.table-smiu thead {
+  background-color: var(--smiu-primary);
+  color: #fff;
+}
+
+/* ---------- Event details page ---------- */
+.event-banner {
+  height: 380px;
+  object-fit: cover;
+  border-radius: var(--smiu-radius);
+  box-shadow: var(--smiu-shadow);
+}
+
+.accordion-smiu .accordion-button:not(.collapsed) {
+  background-color: rgba(13, 59, 102, 0.08);
+  color: var(--smiu-primary);
+  font-weight: 600;
+}
+
+/* ---------- Team cards (contact page) ---------- */
+.team-card {
+  text-align: center;
+  border: none;
+  border-radius: var(--smiu-radius);
+  box-shadow: var(--smiu-shadow);
+  padding: 1.75rem 1rem;
+  transition: var(--smiu-transition);
+}
+
+.team-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--smiu-shadow-hover);
+}
+
+.team-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--smiu-light);
+  box-shadow: var(--smiu-shadow);
+  margin-bottom: 1rem;
+}
+
+/* ---------- Forms ---------- */
+.form-card {
+  background: #fff;
+  border-radius: var(--smiu-radius);
+  box-shadow: var(--smiu-shadow);
+  padding: 2.5rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--smiu-primary);
+  box-shadow: 0 0 0 0.2rem rgba(13, 59, 102, 0.2);
+}
+
+/* ---------- Back to top ---------- */
+.btn-back-to-top {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: var(--smiu-primary);
+  color: #fff;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--smiu-shadow);
+  z-index: 1050;
+  transition: var(--smiu-transition);
+}
+
+.btn-back-to-top:hover {
+  background-color: var(--smiu-secondary);
+  color: #fff;
+}
+
+/* ---------- Misc ---------- */
+.fade-in-up {
+  animation: fadeInUp 0.6s ease both;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 767.98px) {
+  .hero-section { min-height: 70vh; text-align: center; }
+  .hero-section p.lead { margin-left: auto; margin-right: auto; }
+  .section-padding { padding: 3rem 0; }
+}
