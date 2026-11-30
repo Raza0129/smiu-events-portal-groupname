@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMIU Events Portal - Register</title>
+  <meta name="description" content="Register for an upcoming SMIU event.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-smiu sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><i class="bi bi-mortarboard-fill me-2"></i>SMIU Events Portal</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMain">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+            <li class="nav-item"><a class="nav-link" href="societies.html">Societies</a></li>
+            <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section-padding">
+      <div class="container">
+        <h1 class="section-title text-center">Event Registration</h1>
+        <p class="section-subtitle text-center">Fill in your details below to register for an SMIU event</p>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <div class="form-card">
+
+              <div id="registrationSuccess" class="alert alert-success d-none" role="alert">
+                <i class="bi bi-check-circle-fill me-2"></i>Registration submitted successfully! A confirmation will be sent to your email.
+              </div>
+
+              <form id="registrationForm" class="row g-3 needs-validation" novalidate>
+
+                <div class="col-md-6">
+                  <label for="fullName" class="form-label">Full Name</label>
+                  <input type="text" class="form-control" id="fullName" placeholder="e.g. Ahmed Khan" required>
+                  <div class="invalid-feedback">Please enter your full name.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="rollNumber" class="form-label">University Roll Number</label>
+                  <input type="text" class="form-control" id="rollNumber" placeholder="e.g. 2023-CS-01" required>
+                  <div class="invalid-feedback">Please enter your roll number.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email Address</label>
+                  <input type="email" class="form-control" id="email" placeholder="name@smiu.edu.pk" required>
+                  <div class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="phone" class="form-label">Phone Number</label>
+                  <input type="tel" class="form-control" id="phone" placeholder="03xx-xxxxxxx" pattern="[0-9+\-\s]{7,15}" required>
+                  <div class="invalid-feedback">Please enter a valid phone number.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="department" class="form-label">Department</label>
+                  <select class="form-select" id="department" required>
+                    <option value="" selected disabled>Choose department...</option>
+                    <option>Computer Science</option>
+                    <option>Business Administration</option>
+                    <option>Media &amp; Communication</option>
+                    <option>Social Sciences</option>
+                    <option>Commerce</option>
+                    <option>Education</option>
+                  </select>
+                  <div class="invalid-feedback">Please select your department.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="eventSelect" class="form-label">Event</label>
+                  <select class="form-select" id="eventSelect" required>
+                    <option value="" selected disabled>Choose an event...</option>
+                    <option>SMIU Tech Fest 2026</option>
+                    <option>Cultural Night 2026</option>
+                    <option>Annual Sports Gala</option>
+                    <option>Career &amp; Internship Expo</option>
+                    <option>Hackathon 48</option>
+                    <option>Literary Fest</option>
+                    <option>Entrepreneurship Summit</option>
+                    <option>Robotics Workshop</option>
+                  </select>
+                  <div class="invalid-feedback">Please select an event.</div>
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label d-block">Academic Year</label>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="academicYear" id="year1" value="1st Year" required>
+                    <label class="form-check-label" for="year1">1st Year</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="academicYear" id="year2" value="2nd Year">
+                    <label class="form-check-label" for="year2">2nd Year</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="academicYear" id="year3" value="3rd Year">
+                    <label class="form-check-label" for="year3">3rd Year</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="academicYear" id="year4" value="4th Year">
+                    <label class="form-check-label" for="year4">4th Year</label>
+                  </div>
+                  <div class="invalid-feedback d-block" style="display:none;"></div>
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label d-block">Areas of Interest</label>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="interestTech" value="Technology">
+                    <label class="form-check-label" for="interestTech">Technology</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="interestSports" value="Sports">
+                    <label class="form-check-label" for="interestSports">Sports</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="interestCultural" value="Cultural">
+                    <label class="form-check-label" for="interestCultural">Cultural</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="interestBusiness" value="Business">
+                    <label class="form-check-label" for="interestBusiness">Business</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="interestSocial" value="Social">
+                    <label class="form-check-label" for="interestSocial">Social</label>
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <label for="message" class="form-label">Additional Message</label>
+                  <textarea class="form-control" id="message" rows="3" placeholder="Any dietary requirements, accessibility needs, or questions..."></textarea>
+                </div>
+
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="termsCheck" required>
+                    <label class="form-check-label" for="termsCheck">
+                      I agree to the terms and conditions of the SMIU Events Portal.
+                    </label>
+                    <div class="invalid-feedback">You must agree before submitting.</div>
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <button type="submit" class="btn btn-smiu-primary btn-lg w-100">Submit Registration</button>
+                </div>
+
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-smiu pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h5><i class="bi bi-mortarboard-fill me-2"></i>SMIU Events Portal</h5>
+          <p>Connecting SMIU students with university events, societies, and opportunities to get involved on campus.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="societies.html">Societies</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>Contact Us</h5>
+          <ul class="list-unstyled">
+            <li><i class="bi bi-geo-alt-fill me-2"></i>Sindh Madressatul Islam University, Karachi</li>
+            <li><i class="bi bi-envelope-fill me-2"></i>studentaffairs@smiu.edu.pk</li>
+            <li><i class="bi bi-telephone-fill me-2"></i>+92-21-99203200</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom text-center pt-3 mt-4">
+        <p class="mb-0">&copy; 2026 SMIU Student Affairs Office. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTopBtn" class="btn-back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>
